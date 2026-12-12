@@ -174,7 +174,7 @@ This document provides a short description of each cell in the `PhishGuard_AI.ip
 159. Saves the extracted feature dataset to Google Drive.
 160. Validates the processed dataset for dimensions, data types, missing values, and infinite values.
 
-## Cells 161–204: Data Preparation, Model Training and Evaluation
+## Cells 161–203: Data Preparation, Model Training and Evaluation
 
 161. Combines extracted features with URLs and checks for duplicate URLs with conflicting labels.
 162. Removes duplicate URLs while keeping the first occurrence.
@@ -219,8 +219,3 @@ This document provides a short description of each cell in the `PhishGuard_AI.ip
 201. Trains another model after removing path and query features.
 202. Compares the full V2 model with the models that exclude path and query features.
 203. Saves the final V2 Random Forest model and its feature column information.
-204. Empty cell – no code or output is present.
-
----
-
-**Note:** The notebook contains 204 cells. The descriptions follow the order of the uploaded notebook and briefly state the purpose of each cell.
