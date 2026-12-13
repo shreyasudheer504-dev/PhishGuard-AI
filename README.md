@@ -447,9 +447,19 @@ joblib
 - Deployment with cloud hosting.
 - Enhanced URL analysis and explainable AI features.
 
-## Author
+## Group Members
 
-**Shreya Sudheer U**
+**1. Shreya Sudheer U**
+
+**2. Malavika P Raju**
+
+**3. Lakshmi Priya P V**
+
+Computer Science and Engineering
+
+APJ Abdul Kalam Technological University (KTU)
+
+MES College of Engineering
 
 Computer Science Engineering Student
 
